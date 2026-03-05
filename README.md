@@ -38,7 +38,7 @@ This project is a minimal Symfony 6.4 application that demonstrates a **Dashboar
 
 ### Requirements
 
-- **PHP**: 8.2+
+- **PHP**: 8.2+ //(For now I am using 8.1 in his project)
 - **Composer**
 
 ### Setup Instructions
