@@ -86,6 +86,9 @@ http://127.0.0.1:8000/dashboard?page=2&pageSize=100&orderBy=value&direction=desc
 
 The endpoint returns JSON with `page`, `pageSize`, `total` and `items` (table rows).
 
+For browser:
+http://127.0.0.1:8000/dashboard/html
+
 ### Running Unit Tests
 
 Execute PHPUnit from the project root:
