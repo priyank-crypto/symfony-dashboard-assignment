@@ -15,6 +15,7 @@ final class DashboardController extends AbstractController
     #[Route('/dashboard', name: 'dashboard_index', methods: ['GET'])]
     public function index(Request $request, GetDashboardPageHandler $handler): JsonResponse
     {
+        /** for now I am using max and min to avoid errors, but in a real project I would use a validator */
         $page = max(1, (int) $request->query->get('page', 1));
         $pageSize = max(1, min(1000, (int) $request->query->get('pageSize', 50)));
         $orderBy = $request->query->get('orderBy');
@@ -45,6 +46,7 @@ final class DashboardController extends AbstractController
     #[Route('/dashboard/html', name: 'dashboard_html', methods: ['GET'])]
     public function html(Request $request, GetDashboardPageHandler $handler): Response
     {
+        /** for now I am using max and min to avoid errors, for now default page is 1 and page size is 50 */
         $page = max(1, (int) $request->query->get('page', 1));
         $pageSize = max(1, min(1000, (int) $request->query->get('pageSize', 50)));
         $orderBy = $request->query->get('orderBy', 'id');
